@@ -1,0 +1,733 @@
+<!DOCTYPE html>
+<html lang="en" data-bs-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- EDIT: Page title and description (shown in Google results and browser tabs) -->
+  <title>Robylyn Flores | Aspiring Software Developer</title>
+  <meta name="description" content="Portfolio of Robylyn Flores, a 4th-year BS Computer Science student and aspiring software developer. Projects, skills, capstone, experience and contact details.">
+  <meta name="author" content="Robylyn Flores">
+  <meta name="theme-color" content="#070b17">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%2322d3ee'/%3E%3Cstop offset='1' stop-color='%238b5cf6'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='16' fill='url(%23g)'/%3E%3Ctext x='50%25' y='56%25' text-anchor='middle' dominant-baseline='middle' font-family='Arial' font-weight='700' font-size='28' fill='%23070b17'%3EJD%3C/text%3E%3C/svg%3E">
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Bootstrap 5 + Bootstrap Icons -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+  <!-- Custom styles -->
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+
+<body>
+  <!-- Keyboard users can jump past the navigation -->
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <!-- ============ PRELOADER ============ -->
+  <div id="preloader" class="preloader" aria-hidden="true">
+    <div class="preloader-inner">
+      <span class="preloader-mark">Robylyn Flores</span>
+      <span class="preloader-bar"><span></span></span>
+    </div>
+  </div>
+
+  <!-- ============ NAVIGATION ============ -->
+  <header>
+    <nav id="mainNav" class="navbar navbar-expand-lg fixed-top" aria-label="Main navigation">
+      <div class="container">
+        <a class="navbar-brand brand" href="#home" aria-label="Robylyn Flores, go to top of page">
+          <span class="brand-name">Robylyn Flores</span>
+        </a>
+
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu"
+                aria-controls="navMenu" aria-expanded="false" aria-label="Open menu">
+          <span class="toggler-bar"></span>
+          <span class="toggler-bar"></span>
+          <span class="toggler-bar"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navMenu">
+          <ul class="navbar-nav ms-auto align-items-lg-center">
+            <li class="nav-item"><a class="nav-link" href="#home" data-nav="home">Home</a></li>
+            <li class="nav-item"><a class="nav-link" href="#about" data-nav="about">About</a></li>
+            <li class="nav-item"><a class="nav-link" href="#skills" data-nav="skills">Skills</a></li>
+            <li class="nav-item"><a class="nav-link" href="#projects" data-nav="projects">Certificate</a></li>
+            <li class="nav-item"><a class="nav-link" href="#education" data-nav="education">Education</a></li>
+            <li class="nav-item"><a class="nav-link" href="#experience" data-nav="experience">Experience</a></li>
+            <li class="nav-item"><a class="nav-link" href="#contact" data-nav="contact">Contact</a></li>
+          </ul>
+          <a class="btn btn-accent btn-sm nav-cta ms-lg-3" href="assets/documents/roby.pdf" download>
+            <i class="bi bi-download" aria-hidden="true"></i> Resume
+          </a>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main" tabindex="-1">
+
+    <!-- ============ HERO ============ -->
+    <section id="home" class="hero" aria-labelledby="hero-title">
+      <div class="hero-bg" aria-hidden="true">
+        <span class="blob blob-1"></span>
+        <span class="blob blob-2"></span>
+        <span class="blob blob-3"></span>
+        <span class="hero-grid"></span>
+      </div>
+
+      <div class="container position-relative">
+        <div class="row align-items-center gy-5">
+          <div class="col-lg-7 order-2 order-lg-1 text-center text-lg-start">
+            <!-- EDIT: availability / graduation year -->
+            <p class="status-pill reveal">
+              <span class="status-dot" aria-hidden="true"></span>
+              Open to internships &amp; junior roles &middot; Graduating 2027
+            </p>
+
+            <h1 id="hero-title" class="hero-title reveal" data-delay="1">
+              Hi, I'm <span class="gradient-text">Robylyn Flores</span>
+            </h1>
+
+            <!-- Typing animation. EDIT the titles inside data-words (keep the JSON format). -->
+            <p class="hero-role reveal" data-delay="2">
+              <span class="visually-hidden">Aspiring Software Developer, Web Developer and Computer Science Student.</span>
+              <span aria-hidden="true">
+                <span id="typed" class="typed"
+                      data-words='["Aspiring Software Developer", "Web Developer", "Computer Science Student", "Problem Solver"]'>Aspiring Software Developer</span><span class="typed-caret"></span>
+              </span>
+            </p>
+
+            <!-- EDIT: short introduction (1–2 sentences) -->
+            <p class="hero-intro reveal" data-delay="3">
+              4th-year BS Computer Science student who builds clean, reliable web and desktop applications
+              with Java, Python, JavaScript and MySQL. I enjoy turning real campus and business problems into useful software.
+            </p>
+
+            <div class="hero-actions reveal" data-delay="4">
+              <a href="#projects" class="btn btn-accent btn-lg">
+                <i class="bi bi-grid-1x2" aria-hidden="true"></i> View My Projects
+              </a>
+              <a href="assets/documents/roby.pdf" class="btn btn-ghost btn-lg" download>
+                <i class="bi bi-file-earmark-arrow-down" aria-hidden="true"></i> Download My Resume
+              </a>
+            </div>
+
+            <!-- EDIT: social links -->
+            <ul class="social-list justify-content-center justify-content-lg-start reveal" data-delay="5" aria-label="Social profiles">
+              <li><a href="https://github.com/" target="_blank" rel="noopener" aria-label="GitHub (opens in new tab)"><i class="bi bi-github" aria-hidden="true"></i></a></li>
+              <li><a href="https://www.linkedin.com/" target="_blank" rel="noopener" aria-label="LinkedIn (opens in new tab)"><i class="bi bi-linkedin" aria-hidden="true"></i></a></li>
+              <li><a href="https://www.facebook.com/" target="_blank" rel="noopener" aria-label="Facebook (opens in new tab)"><i class="bi bi-facebook" aria-hidden="true"></i></a></li>
+              <li><a href="mailto:juan.delacruz@email.com" aria-label="Send me an email"><i class="bi bi-envelope-fill" aria-hidden="true"></i></a></li>
+            </ul>
+          </div>
+
+          <div class="col-lg-5 order-1 order-lg-2">
+            <div class="profile-wrap reveal" data-delay="2">
+              <div class="profile-ring" aria-hidden="true"></div>
+              <img src="assets/images/roby.jpg" class="profile-img" width="800" height="800"
+                   alt="Portrait of Robylyn Flores" fetchpriority="high">
+              <!-- <div class="floating-chip chip-top" aria-hidden="true"><i class="bi bi-code-slash"></i> Full-Stack Web</div> -->
+              <div class="floating-chip chip-bottom" aria-hidden="true"><i class="bi bi-mortarboard-fill"></i> BSCS 2027</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <a href="#about" class="scroll-cue" aria-label="Scroll to About section">
+        <span class="mouse" aria-hidden="true"><span></span></span>
+      </a>
+    </section>
+
+    <!-- ============ ABOUT ============ -->
+    <section id="about" class="section" aria-labelledby="about-title">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow">About me</p>
+          <h2 id="about-title" class="section-title">Developer in training, problem solver by habit</h2>
+        </div>
+
+        <div class="row g-4 g-lg-5 align-items-stretch">
+          <div class="col-lg-5 reveal">
+            <div class="glass-card about-card h-100">
+              <img src="assets/images/sorsu.jpg" width="1000" height="700" class="about-img" loading="lazy"
+                   alt="Illustration of a developer workspace with code on a laptop screen">
+              <!-- EDIT: quick facts -->
+              <dl class="fact-list">
+                <div><dt><i class="bi bi-mortarboard" aria-hidden="true"></i> Degree</dt><dd>BS Computer Science</dd></div>
+                <div><dt><i class="bi bi-calendar-check" aria-hidden="true"></i> Year</dt><dd>4th Year &middot; 2023–2027</dd></div>
+                <div><dt><i class="bi bi-geo-alt" aria-hidden="true"></i> Location</dt><dd>SORSOGON STATE UNIVERSITY-BC</dd></div>
+                <!-- <div><dt><i class="bi bi-briefcase" aria-hidden="true"></i> Looking for</dt><dd>Junior Developer / Internship</dd></div> -->
+              </dl>
+            </div>
+          </div>
+
+          <div class="col-lg-7 reveal" data-delay="1">
+            <div class="about-text">
+              <!-- EDIT: personal introduction -->
+              <p class="lead-text">
+                I'm a graduating Computer Science student who loves building things that people actually use,
+                from a clinic appointment system for our campus to small tools that automate boring tasks.
+              </p>
+
+              <div class="row g-3 mt-1">
+                <div class="col-md-6">
+                  <div class="info-block">
+                    <h3><i class="bi bi-book" aria-hidden="true"></i> Academic background</h3>
+                    <!-- EDIT -->
+                    <p>BSCS at Sorsogn State University - Bulan Campus, focusing on software engineering, databases and web systems.</p>
+                  </div>
+                </div>
+                <div class="col-md-6">
+                  <div class="info-block">
+                    <h3><i class="bi bi-flag" aria-hidden="true"></i> Career goal</h3>
+                    <!-- EDIT -->
+                    <p>Start as a Junior Software or Web Developer, grow into a full-stack engineer, and ship products that scale.</p>
+                  </div>
+                </div>
+              </div>
+
+              <h3 class="sub-title">Areas of interest</h3>
+              <!-- EDIT: interests -->
+              <ul class="chip-list" aria-label="Areas of interest">
+                <li>Web Development</li>
+                <li>Software Engineering</li>
+                <!-- <li>Database Design</li> -->
+                <li>UI/UX Design</li>
+                <!-- <li>Cloud Computing</li> -->
+                <li>Machine Learning</li>
+              </ul>
+
+              <h3 class="sub-title">Personal strengths</h3>
+              <!-- EDIT: strengths -->
+              <ul class="strength-grid">
+                <li><i class="bi bi-lightbulb" aria-hidden="true"></i><span><strong>Analytical thinker</strong> Breaks big problems into small, testable steps.</span></li>
+                <li><i class="bi bi-people" aria-hidden="true"></i><span><strong>Team player</strong> Led a 4-member capstone team using Git and Scrum.</span></li>
+                <li><i class="bi bi-lightning-charge" aria-hidden="true"></i><span><strong>Fast learner</strong> Picks up new frameworks and tools quickly.</span></li>
+                <li><i class="bi bi-chat-dots" aria-hidden="true"></i><span><strong>Clear communicator</strong> Explains technical ideas to non-technical users.</span></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ SKILLS ============ -->
+    <section id="skills" class="section section-alt" aria-labelledby="skills-title">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow">Technical skills</p>
+          <h2 id="skills-title" class="section-title">What I work with</h2>
+          <p class="section-sub">Grouped by area, with an honest self-rated level for each.</p>
+        </div>
+
+        <div class="row g-4">
+          <div class="col-md-6 col-lg-4 reveal">
+            <article class="glass-card skill-card h-100">
+              <header class="skill-card-head">
+                <span class="icon-badge" aria-hidden="true"><i class="bi bi-braces"></i></span>
+                <h3>Programming Languages</h3>
+              </header>
+              <div class="skill" data-level="50"><div class="skill-head"><span class="skill-name">Java</span><span class="skill-value"></span></div><div class="skill-track"><div class="skill-fill"></div></div></div>
+              <div class="skill" data-level="80"><div class="skill-head"><span class="skill-name">Python</span><span class="skill-value"></span></div><div class="skill-track"><div class="skill-fill"></div></div></div>
+              <div class="skill" data-level="65"><div class="skill-head"><span class="skill-name">C++</span><span class="skill-value"></span></div><div class="skill-track"><div class="skill-fill"></div></div></div>
+              <div class="skill" data-level="70"><div class="skill-head"><span class="skill-name">JavaScript</span><span class="skill-value"></span></div><div class="skill-track"><div class="skill-fill"></div></div></div>
+              <div class="skill" data-level="60"><div class="skill-head"><span class="skill-name">PHP</span><span class="skill-value"></span></div><div class="skill-track"><div class="skill-fill"></div></div></div>
+            </article>
+          </div>
+
+          <div class="col-md-6 col-lg-4 reveal" data-delay="1">
+            <article class="glass-card skill-card h-100">
+              <header class="skill-card-head">
+                <span class="icon-badge" aria-hidden="true"><i class="bi bi-window-stack"></i></span>
+                <h3>Web Development</h3>
+              </header>
+              <div class="skill" data-level="92"><div class="skill-head"><span class="skill-name">HTML5</span><span class="skill-value"></span></div><div class="skill-track"><div class="skill-fill"></div></div></div>
+              <div class="skill" data-level="88"><div class="skill-head"><span class="skill-name">CSS3</span><span class="skill-value"></span></div><div class="skill-track"><div class="skill-fill"></div></div></div>
+              <div class="skill" data-level="85"><div class="skill-head"><span class="skill-name">Bootstrap</span><span class="skill-value"></span></div><div class="skill-track"><div class="skill-fill"></div></div></div>
+              <div class="skill" data-level="80"><div class="skill-head"><span class="skill-name">JavaScript (DOM)</span><span class="skill-value"></span></div><div class="skill-track"><div class="skill-fill"></div></div></div>
+            </article>
+          </div>
+
+          <div class="col-md-6 col-lg-4 reveal" data-delay="2">
+            <article class="glass-card skill-card h-100">
+              <header class="skill-card-head">
+                <span class="icon-badge" aria-hidden="true"><i class="bi bi-database"></i></span>
+                <h3>Database Management</h3>
+              </header>
+              <div class="skill" data-level="70"><div class="skill-head"><span class="skill-name">MySQL</span><span class="skill-value"></span></div><div class="skill-track"><div class="skill-fill"></div></div></div>
+              <div class="skill" data-level="60"><div class="skill-head"><span class="skill-name">Firebase</span><span class="skill-value"></span></div><div class="skill-track"><div class="skill-fill"></div></div></div>
+              <div class="skill" data-level="80"><div class="skill-head"><span class="skill-name">Database Design (ERD)</span><span class="skill-value"></span></div><div class="skill-track"><div class="skill-fill"></div></div></div>
+            </article>
+          </div>
+
+          <div class="col-md-6 col-lg-4 reveal">
+            <article class="glass-card skill-card h-100">
+              <header class="skill-card-head">
+                <span class="icon-badge" aria-hidden="true"><i class="bi bi-tools"></i></span>
+                <h3>Tools &amp; Technologies</h3>
+              </header>
+              <div class="skill" data-level="75"><div class="skill-head"><span class="skill-name">Git</span><span class="skill-value"></span></div><div class="skill-track"><div class="skill-fill"></div></div></div>
+              <div class="skill" data-level="80"><div class="skill-head"><span class="skill-name">GitHub</span><span class="skill-value"></span></div><div class="skill-track"><div class="skill-fill"></div></div></div>
+              <div class="skill" data-level="90"><div class="skill-head"><span class="skill-name">VS Code</span><span class="skill-value"></span></div><div class="skill-track"><div class="skill-fill"></div></div></div>
+              <div class="skill" data-level="90"><div class="skill-head"><span class="skill-name">Figma</span><span class="skill-value"></span></div><div class="skill-track"><div class="skill-fill"></div></div></div>
+            </article>
+          </div>
+
+          <div class="col-md-6 col-lg-4 reveal" data-delay="1">
+            <article class="glass-card skill-card h-100">
+              <header class="skill-card-head">
+                <span class="icon-badge" aria-hidden="true"><i class="bi bi-stars"></i></span>
+                <h3>Other Skills</h3>
+              </header>
+              <div class="skill" data-level="88"><div class="skill-head"><span class="skill-name">Problem Solving</span><span class="skill-value"></span></div><div class="skill-track"><div class="skill-fill"></div></div></div>
+              <div class="skill" data-level="82"><div class="skill-head"><span class="skill-name">Debugging</span><span class="skill-value"></span></div><div class="skill-track"><div class="skill-fill"></div></div></div>
+              <div class="skill" data-level="90"><div class="skill-head"><span class="skill-name">UI/UX Design</span><span class="skill-value"></span></div><div class="skill-track"><div class="skill-fill"></div></div></div>
+            </article>
+          </div>
+
+          <div class="col-md-6 col-lg-4 reveal" data-delay="2">
+            <article class="glass-card skill-card learning-card h-100">
+              <header class="skill-card-head">
+                <span class="icon-badge" aria-hidden="true"><i class="bi bi-rocket-takeoff"></i></span>
+                <h3>Currently Learning</h3>
+              </header>
+              <p class="text-muted-soft mb-3">Technologies I'm actively studying through personal projects and online courses.</p>
+              <!-- EDIT -->
+              <ul class="chip-list" aria-label="Currently learning">
+                <li>REST APIs</li>
+                <!-- <li>Docker</li> -->
+                <li>Cloud (AWS)</li>
+                <!-- <li>Unit Testing</li> -->
+                <li>Data Structures</li>
+              </ul>
+              <p class="skill-legend mt-auto">
+                <span><b class="legend-dot lv-1"></b>Beginner</span>
+                <span><b class="legend-dot lv-2"></b>Intermediate</span>
+                <span><b class="legend-dot lv-3"></b>Advanced</span>
+              </p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ certificate ============ -->
+    <section id="projects" class="section" aria-labelledby="projects-title">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow">Featured certificates</p>
+          <h2 id="projects-title" class="section-title">Things I've earned</h2>
+          <p class="section-sub">Filter by type.</p>
+        </div>
+
+        <div class="filter-bar reveal" role="group" aria-label="Filter projects by category">
+          <button type="button" class="filter-btn active" data-filter="all" aria-pressed="true">All</button>
+          <button type="button" class="filter-btn" data-filter="cert" aria-pressed="false">Course Certificate</button>
+          <button type="button" class="filter-btn" data-filter="comple" aria-pressed="false">Certificate of Completion</button>
+          <button type="button" class="filter-btn" data-filter="others" aria-pressed="false">Others</button>
+          <!-- <button type="button" class="filter-btn" data-filter="database" aria-pressed="false">Database</button> -->
+        </div>
+        <p id="filterStatus" class="visually-hidden" aria-live="polite"></p>
+
+        <div class="row g-4" id="projectGrid">
+          <!-- Cert 1:  -->
+          <div class="col-md-6 col-lg-4 project-item" data-category="cert comple">
+            <article class="project-card h-100">
+              <div class="project-thumb">
+                <img src="assets/images/cert/html.jpg" width="1200" height="750" loading="lazy"
+                     >
+                <!-- <span class="project-badge"><i class="bi bi-award" aria-hidden="true"></i> Course Certificate</span> -->
+              </div>
+              <div class="project-body">
+                <!-- <p class="project-cat">Web App &middot; Database</p> -->
+                <h3 class="project-title">HTML</h3>
+              </div>
+            </article>
+          </div>
+
+          <!-- cert 2 -->
+          <div class="col-md-6 col-lg-4 project-item" data-category="cert comple">
+            <article class="project-card h-100">
+              <div class="project-thumb">
+                <img src="assets/images/cert/css.jpg" width="1200" height="750" loading="lazy">
+                <!-- <span class="project-badge"><i class="bi bi-award" aria-hidden="true"></i> Course Certificate</span> -->
+              </div>
+              <div class="project-body">
+                <!-- <p class="project-cat">Web App &middot; Database</p> -->
+                <h3 class="project-title">CSS</h3>
+              </div>
+            </article>
+          </div>
+
+          <!-- Cert 3 -->
+          <div class="col-md-6 col-lg-4 project-item" data-category="cert comple">
+            <article class="project-card h-100">
+              <div class="project-thumb">
+                <img src="assets/images/cert/js.jpg" width="1200" height="750" loading="lazy">
+                <!-- <span class="project-badge"><i class="bi bi-award" aria-hidden="true"></i> Course Certificate</span> -->
+              </div>
+              <div class="project-body">
+                <!-- <p class="project-cat">Web App &middot; Database</p> -->
+                <h3 class="project-title">JavaScript</h3>
+              </div>
+            </article>
+          </div>
+
+          <!-- Project 4 -->
+          <div class="col-md-6 col-lg-4 project-item" data-category="comple">
+            <article class="project-card h-100">
+              <div class="project-thumb">
+                <img src="assets/images/cert/nstp.jpg" width="1200" height="750" loading="lazy"
+                     alt="CIVIC WELFARE TRAINING SERVICES (CWTS)">
+              </div>
+              <div class="project-body">
+                <h3 class="project-title">CIVIC WELFARE TRAINING SERVICES (CWTS)</h3>
+              </div>
+            </article>
+          </div>
+
+          <!-- Project 5 -->
+          <div class="col-md-6 col-lg-4 project-item" data-category="comple">
+            <article class="project-card h-100">
+              <div class="project-thumb">
+                <img src="assets/images/cert/ojt.jpg" width="1200" height="750" loading="lazy"
+                     alt="On the Job Training AT SORSU-BC REGISTRAR">
+              </div>
+              <div class="project-body">
+                <h3 class="project-title">On the Job Training AT SORSU-BC REGISTRAR</h3>
+              </div>
+            </article>
+          </div>
+
+          <!-- Project 6 -->
+          <div class="col-md-6 col-lg-4 project-item" data-category="comple">
+            <article class="project-card h-100">
+              <div class="project-thumb">
+                <img src="assets/images/cert/techno.jpg" width="1200" height="750" loading="lazy"
+                     alt="TECHNO HENYO COMPETITION PARTICIPANT 2024">
+              </div>
+              <div class="project-body">
+                <h3 class="project-title">TECHNO HENYO COMPETITION PARTICIPANT 2024</h3>
+              </div>
+            </article>
+          </div>
+
+          <!-- Project 7 -->
+          <div class="col-md-6 col-lg-4 project-item" data-category="others">
+            <article class="project-card h-100">
+              <div class="project-thumb">
+                <img src="assets/images/cert/efat.jpg" width="1200" height="750" loading="lazy"
+                     alt="Emergency First Aid Training(EFAT)">
+              </div>
+              <div class="project-body">
+                <h3 class="project-title">Emergency First Aid Training(EFAT)</h3>
+              </div>
+            </article>
+          </div>
+
+          <!-- Project 8 -->
+          <div class="col-md-6 col-lg-4 project-item" data-category="others">
+            <article class="project-card h-100">
+              <div class="project-thumb">
+                <img src="assets/images/cert/bsa.jpg" width="1200" height="750" loading="lazy"
+                     alt="Capacity Building for Tutors of the TARA, Basa! Tutoring Program">
+              </div>
+              <div class="project-body">
+                <h3 class="project-title">Capacity Building for Tutors of the TARA, Basa! Tutoring Program</h3>
+              </div>
+            </article>
+          </div>
+
+          <!-- Project 9 -->
+          <div class="col-md-6 col-lg-4 project-item" data-category="others">
+            <article class="project-card h-100">
+              <div class="project-thumb">
+                <img src="assets/images/cert/ydw.jpg" width="1200" height="750" loading="lazy"
+                     alt="Youth Development Worker ">
+              </div>
+              <div class="project-body">
+                <h3 class="project-title">Youth Development Worker </h3>
+              </div>
+            </article>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ EDUCATION ============ -->
+    <section id="education" class="section" aria-labelledby="education-title">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow">Education</p>
+          <h2 id="education-title" class="section-title">Academic journey</h2>
+        </div>
+
+        <ol class="timeline">
+          <li class="timeline-item reveal">
+            <span class="timeline-dot" aria-hidden="true"><i class="bi bi-mortarboard-fill"></i></span>
+            <div class="glass-card timeline-card">
+              <p class="timeline-date">2023 – 2027 (expected)</p>
+              <h3>Bachelor of Science in Computer Science</h3>
+              <p class="timeline-org"><i class="bi bi-building" aria-hidden="true"></i> SORSOGON STATE UNIVERSITY-BULAN CAMPUS</p>
+              <ul class="check-list">
+                <li>OJT JUNE 2026 186 HOURS AT SORSU-BC REGISTRAR.</li>
+                <li>TECHNO HENYO COMPETITION PARTICIPANT 2024</li>
+                <li>TARA BASA TUTORING PROGRAM MAY 19 - JUNE 13 2025 & MAY 2026</li>
+              </ul>
+            </div>
+          </li>
+          <li class="timeline-item reveal">
+            <span class="timeline-dot" aria-hidden="true"><i class="bi bi-journal-code"></i></span>
+            <div class="glass-card timeline-card">
+              <p class="timeline-date">2021 – 2023</p>
+              <h3>Senior High School, GENERAL ACADEMIC STRAND</h3>
+              <p class="timeline-org"><i class="bi bi-building" aria-hidden="true"></i> SAN FRANCISCO NATIONAL HIGH SCHOOL</p>
+              <ul class="check-list">
+                <li>CONSISTENT HONOR STUDENT</li>
+              </ul>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ============ EXPERIENCE & ACHIEVEMENTS ============ -->
+    <section id="experience" class="section section-alt" aria-labelledby="experience-title">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow">Experience &amp; achievements</p>
+          <h2 id="experience-title" class="section-title">Where I've applied my skills</h2>
+        </div>
+
+        <!-- EDIT: numbers in data-target -->
+        <div class="row g-3 g-md-4 mb-5">
+          <div class="col-6 col-lg-3 reveal">
+            <div class="glass-card stat-card">
+              <p class="stat-num"><span class="counter" data-target="5">5</span>+</p>
+              <p class="stat-label">Projects completed</p>
+            </div>
+          </div>
+          <div class="col-6 col-lg-3 reveal" data-delay="1">
+            <div class="glass-card stat-card">
+              <p class="stat-num"><span class="counter" data-target="186">186</span></p>
+              <p class="stat-label">OJT hours</p>
+            </div>
+          </div>
+          <div class="col-6 col-lg-3 reveal" data-delay="2">
+            <div class="glass-card stat-card">
+              <p class="stat-num"><span class="counter" data-target="9">9</span></p>
+              <p class="stat-label">Certifications</p>
+            </div>
+          </div>
+          <div class="col-6 col-lg-3 reveal" data-delay="3">
+            <div class="glass-card stat-card">
+              <p class="stat-num"><span class="counter" data-target="4">4</span></p>
+              <p class="stat-label">Hackathons &amp; contests</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="row g-4 g-lg-5">
+          <!-- Work experience timeline -->
+          <div class="col-lg-6">
+            <h3 class="col-title reveal"><i class="bi bi-briefcase" aria-hidden="true"></i> Experience</h3>
+            <ol class="timeline timeline-compact">
+              <li class="timeline-item reveal">
+                <span class="timeline-dot" aria-hidden="true"><i class="bi bi-building-gear"></i></span>
+                <div class="glass-card timeline-card">
+                  <p class="timeline-date">Jun – July 2026</p>
+                  <h4>Front Desk (OJT)</h4>
+                  <p class="timeline-org">Sorsogon State University - Bulan Campus</p>
+                  <ul class="check-list">
+                    <!-- <li>Built 8 responsive pages for a client HR portal using Bootstrap</li> -->
+                    <!-- <li>Fixed 30+ bugs in a PHP/MySQL payroll module</li> -->
+                    <!-- <li>Joined daily stand-ups and code reviews on GitHub</li> -->
+                  </ul>
+                </div>
+              </li>
+              <!-- <li class="timeline-item reveal">
+                <span class="timeline-dot" aria-hidden="true"><i class="bi bi-laptop"></i></span>
+                <div class="glass-card timeline-card">
+                  <p class="timeline-date">2025 – Present</p>
+                  <h4>Freelance Web Developer</h4>
+                  <p class="timeline-org">Part-time, remote</p>
+                  <ul class="check-list">
+                    <li>Delivered websites for 3 small businesses and a school org</li>
+                  </ul>
+                </div>
+              </li>
+              <li class="timeline-item reveal">
+                <span class="timeline-dot" aria-hidden="true"><i class="bi bi-people"></i></span>
+                <div class="glass-card timeline-card">
+                  <p class="timeline-date">2024 – 2026</p>
+                  <h4>Technical Lead, CS Student Society</h4>
+                  <p class="timeline-org">Metro Manila State University</p>
+                  <ul class="check-list">
+                    <li>Organized coding workshops for 150+ students</li>
+                  </ul>
+                </div>
+              </li> -->
+            </ol>
+          </div>
+
+          <!-- Achievements -->
+          <div class="col-lg-6">
+            <h3 class="col-title reveal"><i class="bi bi-trophy" aria-hidden="true"></i> Achievements</h3>
+            <div class="row g-3">
+              <div class="col-sm-6 reveal">
+                <article class="glass-card achieve-card h-100">
+                  <span class="icon-badge" aria-hidden="true"><i class="bi bi-trophy-fill"></i></span>
+                  <h4>1st Place, Hackathon</h4>
+                  <p>Campus Innovation Hackathon 2025: built a lost-and-found web app in 36 hours.</p>
+                </article>
+              </div>
+              <!--   -->
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section id="contact" class="section" aria-labelledby="contact-title">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow">Contact</p>
+          <h2 id="contact-title" class="section-title">Let's work together</h2>
+          <p class="section-sub">Hiring for an internship or junior role, or have a project in mind? I usually reply within 24 hours.</p>
+        </div>
+
+        <div class="row g-4 g-lg-5">
+          <div class="col-lg-5 reveal">
+            <!-- EDIT: contact details -->
+            <ul class="contact-list">
+              <li>
+                <a class="glass-card contact-item" href="mailto:juan.delacruz@email.com">
+                  <span class="icon-badge" aria-hidden="true"><i class="bi bi-envelope"></i></span>
+                  <span><small>Email</small>robylynflores25@email.com</span>
+                </a>
+              </li>
+              <li>
+                <a class="glass-card contact-item" href="tel:+639171234567">
+                  <span class="icon-badge" aria-hidden="true"><i class="bi bi-telephone"></i></span>
+                  <span><small>Phone</small>+63 9702658286</span>
+                </a>
+              </li>
+              <li>
+                <div class="glass-card contact-item">
+                  <span class="icon-badge" aria-hidden="true"><i class="bi bi-geo-alt"></i></span>
+                  <span><small>Location</small>Dolos, Bulan, Sorsogon</span>
+                </div>
+              </li>
+              <li>
+                <a class="glass-card contact-item" href="https://github.com/" target="_blank" rel="noopener">
+                  <span class="icon-badge" aria-hidden="true"><i class="bi bi-github"></i></span>
+                  <span><small>GitHub <span class="visually-hidden">(opens in new tab)</span></small>github.com/robylynflores</span>
+                </a>
+              </li>
+              <!-- <li>
+                <a class="glass-card contact-item" href="https://www.linkedin.com/" target="_blank" rel="noopener">
+                  <span class="icon-badge" aria-hidden="true"><i class="bi bi-linkedin"></i></span>
+                  <span><small>LinkedIn <span class="visually-hidden">(opens in new tab)</span></small>linkedin.com/in/juandelacruz</span>
+                </a>
+              </li> -->
+            </ul>
+            <ul class="social-list mt-4" aria-label="Other social profiles">
+              <li><a href="https://www.facebook.com/" target="_blank" rel="noopener" aria-label="Facebook (opens in new tab)"><i class="bi bi-facebook" aria-hidden="true"></i></a></li>
+              <li><a href="https://www.instagram.com/" target="_blank" rel="noopener" aria-label="Instagram (opens in new tab)"><i class="bi bi-instagram" aria-hidden="true"></i></a></li>
+              <li><a href="https://x.com/" target="_blank" rel="noopener" aria-label="X (opens in new tab)"><i class="bi bi-twitter-x" aria-hidden="true"></i></a></li>
+            </ul>
+          </div>
+
+          <div class="col-lg-7 reveal" data-delay="1">
+            <!--
+              HOW SENDING WORKS (static site, no backend):
+              - By default, "Send Message" opens the visitor's email app with the message pre-filled (to data-email).
+              - To receive messages directly, create a free form at formspree.io (or similar) and paste the URL
+                into data-endpoint, e.g. data-endpoint="https://formspree.io/f/abcdwxyz".
+            -->
+            <form id="contactForm" class="glass-card contact-form" novalidate
+                  data-email="juan.delacruz@email.com" data-endpoint="">
+              <div class="form-note" role="note">
+                <i class="bi bi-info-circle" aria-hidden="true"></i>
+                <p class="mb-0">This is a static website. Pressing <strong>Send Message</strong> opens your email app with your message ready to send.
+                  Direct submission needs an external form service (e.g., Formspree) or a backend.</p>
+              </div>
+
+              <div class="row g-3">
+                <div class="col-md-6">
+                  <label for="cfName" class="form-label">Name</label>
+                  <input type="text" class="form-control" id="cfName" name="name" autocomplete="name" required minlength="2" placeholder="Maria Santos">
+                  <div class="invalid-feedback">Please enter your name.</div>
+                </div>
+                <div class="col-md-6">
+                  <label for="cfEmail" class="form-label">Email</label>
+                  <input type="email" class="form-control" id="cfEmail" name="email" autocomplete="email" required placeholder="maria@company.com">
+                  <div class="invalid-feedback">Please enter a valid email address.</div>
+                </div>
+                <div class="col-12">
+                  <label for="cfSubject" class="form-label">Subject</label>
+                  <input type="text" class="form-control" id="cfSubject" name="subject" required placeholder="Junior Developer opportunity">
+                  <div class="invalid-feedback">Please add a subject.</div>
+                </div>
+                <div class="col-12">
+                  <label for="cfMessage" class="form-label">Message</label>
+                  <textarea class="form-control" id="cfMessage" name="message" rows="5" required minlength="10" placeholder="Hi Juan, I'd like to talk about..."></textarea>
+                  <div class="invalid-feedback">Please write a message (at least 10 characters).</div>
+                </div>
+                <div class="col-12 d-flex flex-wrap align-items-center gap-3">
+                  <button type="submit" class="btn btn-accent btn-lg">
+                    <i class="bi bi-send" aria-hidden="true"></i> Send Message
+                  </button>
+                  <p id="formStatus" class="form-status mb-0" role="status" aria-live="polite"></p>
+                </div>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div>
+          <a class="brand" href="#home"><span class="brand-name">Robylyn Flores</span></a>
+          <!-- EDIT: tagline -->
+          <!-- <p class="footer-tagline">Writing clean code, one commit at a time.</p> -->
+        </div>
+        <nav aria-label="Footer navigation">
+          <ul class="footer-links">
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </nav>
+        <ul class="social-list" aria-label="Social profiles">
+          <li><a href="https://github.com/" target="_blank" rel="noopener" aria-label="GitHub (opens in new tab)"><i class="bi bi-github" aria-hidden="true"></i></a></li>
+          <li><a href="https://www.linkedin.com/" target="_blank" rel="noopener" aria-label="LinkedIn (opens in new tab)"><i class="bi bi-linkedin" aria-hidden="true"></i></a></li>
+          <li><a href="https://www.facebook.com/" target="_blank" rel="noopener" aria-label="Facebook (opens in new tab)"><i class="bi bi-facebook" aria-hidden="true"></i></a></li>
+        </ul>
+      </div>
+      <p class="footer-copy">&copy; <span id="year">2026</span> Robylyn Flores. Built with HTML, CSS, Bootstrap &amp; JavaScript.</p>
+    </div>
+  </footer>
+
+  <!-- Back to top -->
+  <button type="button" id="backToTop" class="back-to-top" aria-label="Back to top">
+    <i class="bi bi-arrow-up" aria-hidden="true"></i>
+  </button>
+
+  <!-- Scripts -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" defer></script>
+  <script src="assets/js/script.js" defer></script>
+</body>
+</html>
